@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love 🤍</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  overflow:hidden;
+  color:white;
+}
+
+/* INTRO */
+#intro{
+  position:fixed;
+  width:100%;
+  height:100vh;
+  background:black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+  animation: fadeOut 2s forwards;
+  animation-delay:3s;
+}
+
+#intro h1{
+  font-size:28px;
+  letter-spacing:3px;
+  animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow{
+  from{opacity:0.5;}
+  to{opacity:1;}
+}
+
+@keyframes fadeOut{
+  to{opacity:0;visibility:hidden;}
+}
+
+/* PAGES */
+.page{
+  position:fixed;
+  width:100%;
+  height:100vh;
+  top:0;
+  left:100%;
+  overflow-y:auto;
+  padding:60px 20px;
+  box-sizing:border-box;
+  transition:0.8s ease;
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+}
+
+.page::before{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  background:rgba(0,0,0,0.6);
+}
+
+.page > *{
+  position:relative;
+  z-index:2;
+}
+
+.page.active{
+  left:0;
+}
+
+h1{
+  text-align:center;
+}
+
+.content{
+  max-width:800px;
+  margin:auto;
+  line-height:1.7;
+  color:#fff5e6;
+  background:rgba(0,0,0,0.45);
+  padding:25px;
+  border-radius:15px;
+  text-shadow:0px 2px 8px rgba(0,0,0,0.8);
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  border-radius:25px;
+  background:white;
+  color:black;
+  margin:20px 5px;
+  cursor:pointer;
+}
+
+img{
+  width:90%;
+  max-width:500px;
+  display:block;
+  margin:25px auto;
+  border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+  <h1>Entering In My Life...</h1>
+</div>
+
+<audio id="player"></audio>
+
+<!-- FUTURE -->
+<div class="page active" id="page1" style="background-image:url('future.jpg')">
+<h1>✨ Future</h1>
+<div class="content">
+
+<p>
+Chalo ayushi aj mai tumhe dil se apne dil ki bat batata hu.
+</p>
+
+<p>
+Jada kuch to nahi kahunga par maine tumhare sath bhot kuch socha tha future me.
+</p>
+
+<p>
+Patanahi vo pura hoga ya nahi par mai hamesha tumhara rahunga in future bhi.
+</p>
+
+<p>
+Dobara pyar to nahi hoga mujhe, tumse hai tumse tha tumse hi rahega.
+</p>
+
+<p>
+Mai bhale hi kisi ke sath rahu par khush nahi rah paunga jitna khush mai tumhare sath tha.
+</p>
+
+<p>
+Meri sadi to mere ghar wale karva denge par vo pyar us ladki ko nahi mil payega jiske liye vo mere pas hogi kyoki mera sara pyar tumhare liye hai.
+</p>
+
+<p>
+I hope ki tum meri ho jao.
+</p>
+
+</div>
+<button onclick="nextPage(2)">Next</button>
+</div>
+
+<!-- PAST -->
+<div class="page" id="page2" style="background-image:url('past.jpg')">
+<h1>🌸 Past</h1>
+<div class="content">
+<p>
+Ab chalo ayushi apne un haseen palo ke bare me bat karte hai jo hamne sath bitaye bhale hi ye safar chota tha par mere liye meri puri jindagi hai.
+</p>
+
+<p>
+Maine jab tumhe pehli bar dekha tha mujhe tumse pyar ho gya tha mai kabhi aisa nahi tha ayushi tum pahli ladki thi jo mere dil ke itne kareeb ayi mujhe pta chala pyar kaise hota hai kaisa feel hota hai jab koi pasand ata hai.
+</p>
+
+<p>
+Fir maine tumhe dekha roj dekhta rha dil me kahi to ye bat thi mai tumse bat karu par darta tha, vo kya hai na pahle kabhi kisi se is tarah se bat nahi ki thi.
+</p>
+
+<p>
+Fir kisi bhi tarah se maine tumse bat start ki, ha pahle din hi maine tumhe dant diya lekin vo dantna mera dantna nahi tha bas meri bato ki suruat thi.
+</p>
+
+<p>
+Fir maine tumhe chidaya, sataya aur ha kafi majak bhi kiya par mere us majak ke piche mera pahla pyar tha.
+</p>
+
+<p>
+Fir maine ek din dil pe hath rakh ke bol hi Diya, ha phone pe kha par sachha tha thoda rude tha par pahli bar tha na isliye mujhe nahi pata tha ki kisi ladki ko sochne ke liye thoda time chahiye hota hai isliye maine tumse kha ki tumhare pas bas 2 ghante hai, par tumne bhi 5 minut me reply de diya tha tumhara ha sunke mujhe jitni khushi hui sayad mujhe usse pahle kabhi nahi hui hogi aur uske bad mai jitni bar bhi khush hua tumhari vajah se hua aur sayad future me bhi tumhari vajah se hota.
+</p>
+
+<p>
+Fir ham jab class me mile the mai thoda nervous tha tumse milne ke liye dhang se bat nahi kar paya patanahi kya utpatang bate kar raha tha par bolna bahut kuch chata tha.
+</p>
+
+<img src="first-meet-class.jpg">
+
+<p>
+Uske bad jis din ham pahli bar ghumne gaye mai bhot exited tha samajh nahi aa rha tha kya karu kya nahi par andar hi andar bhot khush tha first time mai kisi ke sath ghumne ja rha tha apne pasandida ladki ke sath to exited hona to banta tha, mai tumhare sath tha, hatho me hath mujhe laga yahi jindagi hai hamne ghuma ham mandir gaye, ha maine thodi awkward chije ki ham sath me mandir ghume, hamne ashirwad liya jo bhi tumhare sath tha sab dil se tha.
+</p>
+
+<img src="ghummi-ghummi.jpg">
+
+<p>
+Fir hamari vo pahli kiss.
+</p>
+
+<p>
+Fir aya jindagi ka pahla dukh jab mai tumhe chod kar job pe ja rha tha mai soch rha tha kisi bhi tarike se vo cancel ho jaye aur mai tumhare sath rahu bas mai tumhe chod kar nahi jana chahta tha, par aisa nahi hua aur mujhe jana pada mujhe pata hai tum us din bahut roi mai bhi rona chahta tha maine dard apne sine me chupa ke rakha tha ankho me anso the par apna sath soch ka ruk jata tha ki tum meri ho aur mere sath ho.
+</p>
+
+<p>
+Fir aya mera vahi khushi vala pal vapis jis din mai rajasthan se vapas aa rha tha tumse milne vo hamari dusri mulakat jisme mai bhot khush tha mai tumse milne wala tha mai bhot exited tha ham shiv ji ke sthan me the, us din jab maine tumhe dekha mai bhot khush tha ha sayad tumhe dikha nahi hoga kyoki barish thi na to ansu pani me mil gaye par jo bhi ho mai bhot khush tha.
+</p>
+
+<img src="meet-jodhpur.jpg">
+
+<p>
+Uske bad ham dono ke liye ya sayad tumhare liye jada special din jab mera birthday tha, tumhari har wish sidhe mere dil pe ake lagti thi vo sabd aur tumhara pyar se bolna apne pyar ka izhar karna hamesha mere dil me rahega.
+</p>
+
+<img src="celiberation.jpg">
+
+<p>
+Uske bad meri jindagi ka sabse khas aur yadgar din tumhara birthday mere hath me hota to mai sari duniya tumhe de deta, par jitna mujhse hua maine kiya mujhe mere paiso aur time se jada badhkar thi tumhari khushi maine jitna mujhse ho paya kiya sayad mai tumhe khushi dene me kamiyab hua, par vo mere liye mera best din tha aur rahega.
+</p>
+
+<img src="birthday.jpg">
+
+<p>
+Uske bad jab ham vrindavan gaye the aisa nahi tha ki mera man nahi tha jane ka par job ki vajah se thodi dikkat aa rhi thi, tumhe ek din akele rahna pada par mai us vakt tumhare sath tha jab ham tumhare aradhya ke pas the, jo khud prem ki paribhasha hai vo pal bhi mere liye bhot yadgar tha, usi din maine tumhari mang bhi bhari thi.
+</p>
+
+<img src="vrindavan.jpg">
+
+<p>
+Uske bad aya hamari pahli holi ka time jab ham sab rishikesh ghumne gaye the us din bhi maine tumhare sath bhot khushiya dekhi hamne kafi enjoy kiya holi kheli, rang lagaya, par un sab se jada khush mai isliye tha ki tum mere sath thi, us din bhi maine tumhari mang bhari thi.
+</p>
+
+<img src="first-holi.jpg">
+
+<p>
+Mujhe hamare bitaye huye sare lamhe yad hai, jo maine tumhare sath bitaye, tumhare sath bitaya hua har meri liye ek nayi zindagi thi, tum the to lagta tha mere pas kuch hai, ye safar chota tha par meri puri jindagi ban gya.
+</p>
+
+<img src="happy-noments.jpg">
+</div>
+<button onclick="prevPage(1)">Back</button>
+<button onclick="nextPage(3)">Next</button>
+</div>
+
+<!-- MY MISTAKE -->
+<div class="page" id="page3" style="background-image:url('my-mistake.jpg')">
+<h1>💔 Meri Galtiya</h1>
+<div class="content">
+<p>
+Chalo ayushi thoda meri galtiyo ke bare me bat ki jaye.
+</p>
+
+<p>
+Dekho meri pahli galti to ye thi ki mai tumhari life me aya agar mai nasamajh tumhari life me nahi ata to sayad aj tumhari life better hoti tumhari itni beijjati nahi hoti.
+</p>
+
+<p>
+Fir meri galti jab ham mandir gaye the to maine bataya tha maine kuch awkward se chije ki thi mai us galti ke liye bhi bhagwan aur tumse mafi mangta hu maine bhot galat kiya.
+</p>
+
+<p>
+Meri hostel me itne bigde kam kiye daru cigrette ganja aur bhi kya kya, mai un chijo ke liye bhi mafi mangta hu.
+</p>
+
+<p>
+Jab mai tumhare sath haridwar gya tha tumhari mausi se milne maine us din bhi ciggerate pi us chij ke liye bhi tumse sorry bolta hu.
+</p>
+
+<p>
+Mai jab rajasthan se laut kar aya maine tumhe lene ane me late kar diya, tumhe galat jagah khade hone ke liye danta bhi, vo meri galti thi mai uske liye bhi sorry bolta hu.
+</p>
+
+<p>
+Ek bar tum delhi me bus stand pe akeli thi mai tumhe lene me us din bhi late gya tumhe kaisa feel hua hoga mujhe pata hai tum dar gai hogi uske liye bhi sorry.
+</p>
+
+<p>
+Tum jab jodhpur me bimar hui mai apni nind ke chakkar me tumhare pass nahi aa paya mujhe pta hai us time bhi tumhe bhot bura laga hoga uske liye bhi sorry mai us time tumhare sath nahi tha.
+</p>
+
+<p>
+Sorry jab ham tum vrindavan gayi thi mai late ho gya tha vha pe bhi maine tumhe sarminda kiya.
+</p>
+
+<p>
+Sorry jab maine seven season hotel me tumpe hath uthaya, aur sorry jab maine neha aur vanshika ke samne tumhe galat bol diya tha mujhe aisa nahi karna chahiye tha i am sorry.
+</p>
+</div>
+<button onclick="prevPage(2)">Back</button>
+<button onclick="nextPage(4)">Next</button>
+</div>
+
+<!-- SORRY -->
+<div class="page" id="page3" style="background-image:url('sorry.jpg')">
+<h1>🙏 Sorry</h1>
+<div class="content">
+<p>
+I am sorry mai kitne kitne din tak tumhare ghar pe ruka tumhare ghar walo ki beijjati hui tumhari beijjati hui logo ne tumhe bhot kuch kha.
+</p>
+
+<p>
+Sorry anjali ke ghar jane ke liye maine vha bhi tumhari beijjati karvai.
+</p>
+
+<p>
+I am sorry mere sath jo ho rha hai thik ho rha hai aur ab mai yahi chahta hu meri jindagi isi tarah se kate.
+</p>
+
+<p>
+Sorry jab maine tumhe akela mahsoos karaya us chij ke liye sorry maine surya palace me bhi tumhari beijjati karvai.
+</p>
+
+<p>
+I am sorry maine tumhare aur mere khash din, tumhare birthday wale din tumhe akela chod diya.
+</p>
+
+<p>
+Sorry maine apni khushiyo ke chakkar me kabhi kabhi tumhari khushiyan nahi dekhi, par mai hamesha tumse pyar karta tha chahe maine kuch bhi kiya ho, aur tumhe hamesha khud se jada chaha ab mai tumhe meri ma ke bad nahi unke barabar manta hu tumne mujhe meri ma ki tarah pyar kiya aur ek patni ki tarah mera sath Diya.
+</p>
+</div>
+<button onclick="prevPage(3)">Back</button>
+<button onclick="nextPage(5)">Next</button>
+</div>
+
+<!-- I STILL LOVE YOU -->
+<div class="page" id="page3" style="background-image:url('love-you.jpg')">
+<h1>❤️ I Still Love You</h1>
+<div class="content">
+<p>
+Itni sari galtiyon ke bad bhi ek bat nahi badli,mai nahi badla, mera pyar tumhare liye hamesha vaise hi tha.
+</p>
+
+<p>
+Shayad mai perfect nahi tha, shayad maine tumhe sukoon nahi de paya, par mera pyar kabhi jhoota nahi tha.
+</p>
+
+<p>
+Main tumhe pane ki zid nahi kar raha, par jo ehsaas tumhare liye tha vo aaj bhi hai.
+</p>
+
+<p>
+Mera dil aaj bhi tumhara naam se dhadakta hai.
+</p>
+
+<p>
+I still love you.
+</p>
+</div>
+<button onclick="prevPage(4)">Back</button>
+<button onclick="nextPage(6)">Next</button>
+</div>
+
+<!-- LAST MESSAGE -->
+<div class="page" id="page3" style="background-image:url('last-message.jpg')">
+<h1>🌙 Last Message</h1>
+<div class="content">
+<p>
+Ye message tumhe manane ke liye nahi bas dil halka karne ke liye hai.
+</p>
+
+<p>
+Agar maine tumhe kabhi hasaaya to un palo ko yaad rakhna aansuo ko nahi, mai nahi chahta tum udas raho.
+</p>
+
+<p>
+Main tumhe rokunga nahi, bas koshish karunga, jahan bhi raho khush raho.
+</p>
+
+<p>
+Agar ham fir mile to shayad is bar main behtar insaan bankar milun.
+</p>
+</div>
+<img src="last-photo.jpg">
+<button onclick="prevPage(5)">Back</button>
+</div>
+
+<script>
+let songs = ["love-song1.mp3","love-song2.mp3"];
+let index = 0;
+let player = document.getElementById("player");
+player.volume = 0;
+
+/* FADE FUNCTIONS */
+function fadeIn(){
+  let vol = 0;
+  let fade = setInterval(()=>{
+    if(vol < 1){
+      vol += 0.05;
+      player.volume = vol;
+    } else clearInterval(fade);
+  },200);
+}
+
+function fadeOut(callback){
+  let vol = player.volume;
+  let fade = setInterval(()=>{
+    if(vol > 0){
+      vol -= 0.05;
+      player.volume = vol;
+    } else{
+      clearInterval(fade);
+      callback();
+    }
+  },200);
+}
+
+function playSong(){
+  player.src = songs[index];
+  player.play();
+  fadeIn();
+}
+
+function startMusic(){
+  if(!player.src){
+    playSong();
+  }
+}
+
+player.addEventListener("ended",function(){
+  fadeOut(()=>{
+    index++;
+    if(index >= songs.length) index = 0;
+    playSong();
+  });
+});
+
+/* PAGE SWITCH */
+function nextPage(num){
+  document.querySelector(".active").classList.remove("active");
+  document.getElementById("page"+num).classList.add("active");
+  startMusic();
+}
+
+function prevPage(num){
+  document.querySelector(".active").classList.remove("active");
+  document.getElementById("page"+num).classList.add("active");
+}
+</script>
+
+</body>
+</html>
